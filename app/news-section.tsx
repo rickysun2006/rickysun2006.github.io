@@ -1,5 +1,19 @@
 const NEWS_ITEMS = [
   {
+    id: "tei-2027-wip",
+    date: "2026.12",
+    content: (
+      <>
+        One co-first-author paper was accepted to{" "}
+        <a href="https://tei.acm.org/2027/" target="_blank" rel="noreferrer">
+          ACM TEI 2027
+        </a>{" "}
+        as an Extended Abstract (Work in Progress) (an acceptance rate of
+        37.7%). Grateful to my collaborators!
+      </>
+    ),
+  },
+  {
     id: "uist-2026-detroit",
     date: "2026.10",
     content: (

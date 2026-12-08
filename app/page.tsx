@@ -12,7 +12,7 @@ export default function HomePage() {
       <div id="intro" className="intro">
         <div className="intro-main">
           <h1>
-            Hi, this is <span className="intro-accent">Ruqi Sun</span>.{" "}
+            Hi, this is <span className="intro-accent">Ricky Ruqi Sun</span>.{" "}
             <span className="intro-pronouns">(he/they)</span>
           </h1>
           <p className="intro-role">Undergraduate Researcher &middot; SUSTech CSE</p>
@@ -39,8 +39,9 @@ export default function HomePage() {
             .
           </p>
           <p>
-            My research focuses on Human-AI Interaction in the contexts of visualization and
-            creativity support. I am particularly interested in how AI agents shape users&rsquo;
+            My research focuses on <strong>Human-AI Interaction</strong> in the contexts of{" "}
+            <strong>visualization</strong> and <strong>creativity support</strong>. I am
+            particularly interested in how AI agents shape users&rsquo;
             understanding, agency, and decision-making in complex authoring and analytical
             workflows. I design and study interactive systems that make AI-generated
             decisions more visible, reviewable, and open to human revision.
@@ -53,15 +54,6 @@ export default function HomePage() {
             to <a href="mailto:sunrq2024@mail.sustech.edu.cn">reach out</a> if
             you are interested in working together.
           </p>
-
-          <div className="intro-interests">
-            <p>My research interests include:</p>
-            <ul className="interests-list">
-              <li>Human-AI Interaction</li>
-              <li>Visualization</li>
-              <li>Creativity Support Tools</li>
-            </ul>
-          </div>
         </div>
 
         <aside className="intro-sidebar">
@@ -208,6 +200,14 @@ export default function HomePage() {
               </div>
               <div className="pub-links">
                 <a
+                  href="https://dl.acm.org/doi/10.1145/3830398.3830563"
+                  className="pub-link-btn"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  DL
+                </a>
+                <a
                   href="https://arxiv.org/abs/2608.09698v1"
                   className="pub-link-btn"
                   target="_blank"
@@ -272,6 +272,14 @@ export default function HomePage() {
               </div>
               <div className="pub-links">
                 <a
+                  href="https://dl.acm.org/doi/10.1145/3830398.3830560"
+                  className="pub-link-btn"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  DL
+                </a>
+                <a
                   href="https://arxiv.org/abs/2608.16067"
                   className="pub-link-btn"
                   target="_blank"
@@ -327,6 +335,10 @@ export default function HomePage() {
                     Prof. Dongyu Liu
                   </a>
                 </span>
+              </div>
+              <div className="edu-award">
+                UC Davis GREAT Program Outstanding Research Award (one of 3
+                recipients from 22 participants)
               </div>
             </div>
           </li>
