@@ -39,12 +39,10 @@ export default function HomePage() {
             .
           </p>
           <p>
-            <strong>Human-AI interaction</strong>;{" "}
-            <strong>data visualization &amp; visual analytics</strong>;{" "}
-            <strong>AI transparency, explainability &amp; privacy</strong>.
-          </p>
-          <p>
-            I investigate how delegating tasks to AI agents shapes human judgment and
+            My research focuses on <strong>human-AI interaction</strong> and{" "}
+            <strong>data visualization and visual analytics</strong>, with interests in{" "}
+            <strong>AI transparency, explainability, and privacy</strong>. I study how
+            delegating tasks to AI agents shapes human judgment and
             decision-making. Through empirical studies, computational methods, data
             visualization, and interactive system design, I seek to strengthen human
             agency while preserving the benefits of AI automation.
