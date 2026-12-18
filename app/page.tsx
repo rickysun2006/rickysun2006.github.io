@@ -39,20 +39,21 @@ export default function HomePage() {
             .
           </p>
           <p>
-            My research focuses on <strong>Human-AI Interaction</strong> in the contexts of{" "}
-            <strong>visualization</strong> and <strong>creativity support</strong>. I am
-            particularly interested in how AI agents shape users&rsquo;
-            understanding, agency, and decision-making in complex authoring and analytical
-            workflows. I design and study interactive systems that make AI-generated
-            decisions more visible, reviewable, and open to human revision.
+            <strong>Human-AI interaction</strong>;{" "}
+            <strong>data visualization &amp; visual analytics</strong>;{" "}
+            <strong>AI transparency, explainability &amp; privacy</strong>.
+          </p>
+          <p>
+            I investigate how delegating tasks to AI agents shapes human judgment and
+            decision-making. Through empirical studies, computational methods, data
+            visualization, and interactive system design, I seek to strengthen human
+            agency while preserving the benefits of AI automation.
           </p>
 
           <p className="seeking-note">
-            I am currently seeking research collaborations, research internship
-            opportunities, and{" "}
-            <strong>Ph.D. opportunities for Fall 2028</strong>. Please feel free
-            to <a href="mailto:sunrq2024@mail.sustech.edu.cn">reach out</a> if
-            you are interested in working together.
+            I am currently seeking <strong>Ph.D. opportunities for Fall 2028</strong>.{" "}
+            Please feel free to <a href="mailto:sunrq2024@mail.sustech.edu.cn">reach out</a>{" "}
+            if you think there may be a good research fit!
           </p>
         </div>
 
