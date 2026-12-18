@@ -167,7 +167,9 @@ export default function HomePage() {
             <div className="pub-body">
               <div className="pub-title">RAVA: Supporting Reflective Authorship in Visualization Authoring with Coding Agents</div>
               <div className="pub-authors">
-                <strong>Ruqi Sun</strong>, Huanchen Wang, Changxin Chen,{" "}
+                <strong>Ruqi Sun</strong>,{" "}
+                <a href="https://wanghchen.github.io/" className="pub-author-link" target="_blank" rel="noreferrer">Huanchen Wang</a>,{" "}
+                <a href="https://scholar.google.com/citations?user=kRUkO4YAAAAJ&hl=en" className="pub-author-link" target="_blank" rel="noreferrer">Changxin Chen</a>,{" "}
                 <a href="https://cse.sustech.edu.cn/faculty/~mayx/" className="pub-author-link" target="_blank" rel="noreferrer">Yuxin Ma<sup className="pub-corresponding-mark">†</sup></a>,{" "}
                 <a href="https://dongyu.tech/" className="pub-author-link" target="_blank" rel="noreferrer">Dongyu Liu</a>
               </div>
@@ -185,7 +187,10 @@ export default function HomePage() {
             <div className="pub-body">
               <div className="pub-title">Knowledge Alchemy: Composing What AI Works From in Cross-Document Synthesis</div>
               <div className="pub-authors">
-                Wenhui Tao<sup>*</sup>, Changxin Chen<sup>*</sup>, Siying Hu, <strong>Ruqi Sun</strong>, Ximing Zheng, Liuyi Wu, Jiahao Wei, Weixuan Wang,{" "}
+                Wenhui Tao<sup>*</sup>,{" "}
+                <a href="https://scholar.google.com/citations?user=kRUkO4YAAAAJ&hl=en" className="pub-author-link" target="_blank" rel="noreferrer">Changxin Chen<sup>*</sup></a>,{" "}
+                <a href="https://sychh.github.io/" className="pub-author-link" target="_blank" rel="noreferrer">Siying Hu</a>,{" "}
+                <strong>Ruqi Sun</strong>, Ximing Zheng, Liuyi Wu, Jiahao Wei, Weixuan Wang,{" "}
                 and <a href="https://cse.sustech.edu.cn/faculty/~mayx/" className="pub-author-link" target="_blank" rel="noreferrer">Yuxin Ma<sup className="pub-corresponding-mark">†</sup></a>
               </div>
               <div className="pub-venue">ACM Conference on Human Factors in Computing Systems (CHI 2027), accepted, to appear.</div>
