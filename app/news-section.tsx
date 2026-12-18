@@ -1,5 +1,18 @@
 const NEWS_ITEMS = [
   {
+    id: "chi-2027-accepted",
+    date: "2026.12",
+    content: (
+      <>
+        One first-author paper and one fourth-author paper were accepted to{" "}
+        <a href="https://chi2027.acm.org/" target="_blank" rel="noreferrer">
+          ACM CHI 2027
+        </a>
+        . Grateful to my collaborators!
+      </>
+    ),
+  },
+  {
     id: "tei-2027-wip",
     date: "2026.12",
     content: (

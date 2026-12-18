@@ -147,13 +147,49 @@ export default function HomePage() {
 
       {/* ── Publications ────────────────────────────── */}
       <section id="publications">
-        <h2>Publications</h2>
+        <h2>Selected Publications</h2>
         <p className="pub-legend">
           <strong>Bold</strong> = myself &nbsp;&middot;&nbsp;{" "}
+          <sup>*</sup> = equal contribution &nbsp;&middot;&nbsp;{" "}
           <sup className="pub-corresponding-mark">†</sup> = corresponding author &nbsp;&middot;&nbsp;{" "}
           <span className="pub-author-link pub-author-link--sample">Name</span> = homepage
         </p>
         <ul className="pub-list">
+          <li className="pub-item">
+            <div className="pub-visual">
+              <span className="pub-badge">CHI 2027</span>
+              <div className="pub-thumb">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/rava-teaser.jpg" alt="RAVA teaser showing how authors review and revise a coding agent's visualization choices" />
+              </div>
+            </div>
+            <div className="pub-body">
+              <div className="pub-title">RAVA: Supporting Reflective Authorship in Visualization Authoring with Coding Agents</div>
+              <div className="pub-authors">
+                <strong>Ruqi Sun</strong>, Huanchen Wang, Changxin Chen,{" "}
+                <a href="https://cse.sustech.edu.cn/faculty/~mayx/" className="pub-author-link" target="_blank" rel="noreferrer">Yuxin Ma<sup className="pub-corresponding-mark">†</sup></a>,{" "}
+                <a href="https://dongyu.tech/" className="pub-author-link" target="_blank" rel="noreferrer">Dongyu Liu</a>
+              </div>
+              <div className="pub-venue">ACM Conference on Human Factors in Computing Systems (CHI 2027), accepted, to appear.</div>
+            </div>
+          </li>
+          <li className="pub-item">
+            <div className="pub-visual">
+              <span className="pub-badge">CHI 2027</span>
+              <div className="pub-thumb">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/knowledge-alchemy-teaser.jpg" alt="Knowledge Alchemy teaser showing evidence composition and AI-assisted synthesis" />
+              </div>
+            </div>
+            <div className="pub-body">
+              <div className="pub-title">Knowledge Alchemy: Composing What AI Works From in Cross-Document Synthesis</div>
+              <div className="pub-authors">
+                Wenhui Tao<sup>*</sup>, Changxin Chen<sup>*</sup>, Siying Hu, <strong>Ruqi Sun</strong>, Ximing Zheng, Liuyi Wu, Jiahao Wei, Weixuan Wang,{" "}
+                and <a href="https://cse.sustech.edu.cn/faculty/~mayx/" className="pub-author-link" target="_blank" rel="noreferrer">Yuxin Ma<sup className="pub-corresponding-mark">†</sup></a>
+              </div>
+              <div className="pub-venue">ACM Conference on Human Factors in Computing Systems (CHI 2027), accepted, to appear.</div>
+            </div>
+          </li>
           <li className="pub-item">
             <div className="pub-visual">
               <span className="pub-badge">UIST 2026</span>

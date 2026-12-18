@@ -15,9 +15,6 @@ export function SiteNav({ home = false }: { home?: boolean }) {
         <a className="nav-page" href="/cv.pdf" target="_blank" rel="noreferrer">
           CV ↗
         </a>
-        <a className="nav-page" href="/misc/">
-          Misc ↗
-        </a>
       </div>
     </nav>
   );
