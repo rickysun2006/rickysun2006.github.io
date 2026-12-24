@@ -412,6 +412,22 @@ export default function HomePage() {
         <h2>Writing</h2>
         <a
           className="writing-card"
+          href="https://medium.com/@sunruqi10/merry-christmas-anyway-4d7a4c99ef6d?sharedUserId=sunruqi10"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <div className="writing-thumb writing-thumb--christmas">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/merry-christmas-anyway.jpg" alt="Ruqi dressed as Santa beside a Christmas wreath" />
+          </div>
+          <div className="writing-body">
+            <div className="writing-meta">Medium</div>
+            <div className="writing-title">Merry Christmas, Anyway</div>
+            <div className="writing-excerpt">A Santa suit, a bag of lollipops, and a campus patrol car.</div>
+          </div>
+        </a>
+        <a
+          className="writing-card"
           href="https://medium.com/@sunruqi10/i-became-disillusioned-with-hci-i-still-love-it-6e68248b070f"
           target="_blank"
           rel="noreferrer"

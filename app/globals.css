@@ -808,6 +808,10 @@ a:hover {
   text-decoration: none;
 }
 
+.writing-card + .writing-card {
+  margin-top: 1.25rem;
+}
+
 .writing-card:hover .writing-thumb img {
   transform: scale(1.05);
 }
@@ -829,6 +833,10 @@ a:hover {
   object-fit: cover;
   object-position: center 35%;
   transition: transform 0.5s ease;
+}
+
+.writing-thumb--christmas img {
+  object-position: center 22%;
 }
 
 .writing-title {
