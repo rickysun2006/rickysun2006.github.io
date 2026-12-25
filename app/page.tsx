@@ -149,7 +149,6 @@ export default function HomePage() {
         <h2>Selected Publications</h2>
         <p className="pub-legend">
           <strong>Bold</strong> = myself &nbsp;&middot;&nbsp;{" "}
-          <sup>*</sup> = equal contribution &nbsp;&middot;&nbsp;{" "}
           <sup className="pub-corresponding-mark">†</sup> = corresponding author &nbsp;&middot;&nbsp;{" "}
           <span className="pub-author-link pub-author-link--sample">Name</span> = homepage
         </p>
@@ -185,8 +184,8 @@ export default function HomePage() {
             <div className="pub-body">
               <div className="pub-title">Knowledge Alchemy: Composing What AI Works From in Cross-Document Synthesis</div>
               <div className="pub-authors">
-                Wenhui Tao<sup>*</sup>,{" "}
-                <a href="https://scholar.google.com/citations?user=kRUkO4YAAAAJ&hl=en" className="pub-author-link" target="_blank" rel="noreferrer">Changxin Chen<sup>*</sup></a>,{" "}
+                Wenhui Tao,{" "}
+                <a href="https://scholar.google.com/citations?user=kRUkO4YAAAAJ&hl=en" className="pub-author-link" target="_blank" rel="noreferrer">Changxin Chen</a>,{" "}
                 <a href="https://sychh.github.io/" className="pub-author-link" target="_blank" rel="noreferrer">Siying Hu</a>,{" "}
                 <strong>Ruqi Sun</strong>, Ximing Zheng, Liuyi Wu, Jiahao Wei, Weixuan Wang,{" "}
                 and <a href="https://cse.sustech.edu.cn/faculty/~mayx/" className="pub-author-link" target="_blank" rel="noreferrer">Yuxin Ma<sup className="pub-corresponding-mark">†</sup></a>
