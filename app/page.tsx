@@ -171,6 +171,11 @@ export default function HomePage() {
                 <a href="https://dongyu.tech/" className="pub-author-link" target="_blank" rel="noreferrer">Dongyu Liu</a>
               </div>
               <div className="pub-venue">ACM Conference on Human Factors in Computing Systems (CHI 2027), accepted, to appear.</div>
+              <div className="pub-links">
+                <a href="/rava/" className="pub-link-btn">
+                  Project Page
+                </a>
+              </div>
             </div>
           </li>
           <li className="pub-item">
