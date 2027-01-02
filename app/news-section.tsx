@@ -4,7 +4,7 @@ const NEWS_ITEMS = [
     date: "2026.12",
     content: (
       <>
-        One first-author paper and one fourth-author paper were accepted to{" "}
+        My first-author paper RAVA was accepted to{" "}
         <a href="https://chi2027.acm.org/" target="_blank" rel="noreferrer">
           ACM CHI 2027
         </a>
@@ -37,19 +37,6 @@ const NEWS_ITEMS = [
         </a>{" "}
         in Detroit, presenting two papers: VeriForge and SiMUSation. If you’re
         there too, come say hi! I’d love to chat.
-      </>
-    ),
-  },
-  {
-    id: "chi-2027-submit",
-    date: "2026.09",
-    content: (
-      <>
-        4 papers submitted to{" "}
-        <a href="https://chi2027.acm.org/" target="_blank" rel="noreferrer">
-          ACM CHI 2027
-        </a>
-        . Good luck to us 🤞
       </>
     ),
   },

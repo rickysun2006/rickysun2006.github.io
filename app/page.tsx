@@ -180,26 +180,6 @@ export default function HomePage() {
           </li>
           <li className="pub-item">
             <div className="pub-visual">
-              <span className="pub-badge">CHI 2027</span>
-              <div className="pub-thumb">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/knowledge-alchemy-teaser.jpg" alt="Knowledge Alchemy teaser showing evidence composition and AI-assisted synthesis" />
-              </div>
-            </div>
-            <div className="pub-body">
-              <div className="pub-title">Knowledge Alchemy: Composing What AI Works From in Cross-Document Synthesis</div>
-              <div className="pub-authors">
-                Wenhui Tao,{" "}
-                <a href="https://scholar.google.com/citations?user=kRUkO4YAAAAJ&hl=en" className="pub-author-link" target="_blank" rel="noreferrer">Changxin Chen</a>,{" "}
-                <a href="https://sychh.github.io/" className="pub-author-link" target="_blank" rel="noreferrer">Siying Hu</a>,{" "}
-                <strong>Ruqi Sun</strong>, Ximing Zheng, Liuyi Wu, Jiahao Wei, Weixuan Wang,{" "}
-                and <a href="https://cse.sustech.edu.cn/faculty/~mayx/" className="pub-author-link" target="_blank" rel="noreferrer">Yuxin Ma<sup className="pub-corresponding-mark">†</sup></a>
-              </div>
-              <div className="pub-venue">ACM Conference on Human Factors in Computing Systems (CHI 2027), accepted, to appear.</div>
-            </div>
-          </li>
-          <li className="pub-item">
-            <div className="pub-visual">
               <span className="pub-badge">UIST 2026</span>
               <div className="pub-thumb">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
